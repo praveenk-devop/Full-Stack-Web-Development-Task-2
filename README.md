@@ -58,10 +58,10 @@ Internship – Task 2.
 ## Screenshots
 
 ### Home Page
-![Home Page](home-page.png)
+![Home Page](Home_page.png)
 
 ### About Page
-![About Page](about-page.png)
+![About Page](About_page.png)
 
 ### Contact Page
-![Contact Page](contact-page.png)
+![Contact Page](contact_page.png)
