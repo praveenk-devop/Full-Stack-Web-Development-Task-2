@@ -55,3 +55,13 @@ store messages.
 
 Completed as part of Full Stack Web Development
 Internship – Task 2.
+## Screenshots
+
+### Home Page
+![Home Page](home-page.png)
+
+### About Page
+![About Page](about-page.png)
+
+### Contact Page
+![Contact Page](contact-page.png)
